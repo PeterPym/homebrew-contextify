@@ -1,16 +1,16 @@
 class ContextifyCli < Formula
   desc "CLI for querying Contextify database - enables Claude Code/Codex skills"
   homepage "https://contextify.sh"
-  version "1.9.2"
+  version "1.9.3"
   license :cannot_represent
 
   # Download pre-built binary from GitHub releases
   if Hardware::CPU.arm?
     url "https://github.com/PeterPym/contextify/releases/download/v#{version}/contextify-arm64.tar.gz"
-    sha256 "a41fdd612126398eb37120b831ed8850a7e83711ef4c3fa4b6e556f432bfa7bd"
+    sha256 "ed141d145090ff76d864e5e18e8a0ea7f66000a0064d619a2c92605ee28890d8"
   else
     url "https://github.com/PeterPym/contextify/releases/download/v#{version}/contextify-x86_64.tar.gz"
-    sha256 "4b09ef40cf45d7d7a7a7aed77e558429f899c54d59c427d702611b4a86c07dde"
+    sha256 "9b17dd8739ef48e077d029ab8829639dbea3d6ad126c4f871a944d176d9cf7b3"
   end
 
   depends_on :macos

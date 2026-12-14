@@ -1,6 +1,6 @@
 cask "contextify" do
-  version "1.9.2"
-  sha256 "10ffebaea2e38194f6fcf7fcdf85e6e11ae121f064b12cf47d204683a515c6e1"
+  version "1.9.3"
+  sha256 "f3037bd494b4b8e2b3c0d9178eb909dc6a48bc8e38b8d3356cacdf80775665d3"
 
   url "https://github.com/PeterPym/contextify/releases/download/v#{version}/Contextify.dmg"
   name "Contextify"
